@@ -1,9 +1,11 @@
 # Kodedokumentation
 ## Globale variabler
     myPage: number: current side for vis alle funktioner
+    myAppElement: indeholde dom element med id = "myApp"
 
 ## CSS id classes
-    showAllButton
+    id: showAllButton
+    id: myApp
 
 ## setUpShowAllButton
     Find vis alle knappen i DOM med id = "showAllButton"
@@ -17,4 +19,14 @@
     Kald setupNavButtons()
     Hvis vi ikke har data så vis bruger at der gik noget galt kald showError("Fejl 40")
 
-## setupNavButtons
+## setupNavButtons()
+    createElement() for begge knapper
+    addEventlistener til knapper, der enten læg 1 til eller trækker 1 fra myPage og kalder fetchCharacterPage
+    Append knapper til myApp
+
+## showCharacterPage(array)
+    Kræver array med data objecter
+    Map array vis navn og billede med template string
+
+
+
