@@ -30,7 +30,13 @@
     Map array vis navn og billede med template string
 
 ## setup mySearchElement
-        Find "vis alle" knappen i DOM med id = "mySearch"
+    Find søgefelt i DOM med id = "mySearchField"
+    Find "vis alle" knappen i DOM med id = "mySearchButton"
+    addEventListener på søg knap
+    Vis søgeresultat baseret på data
+   
+
+
 
 
 
